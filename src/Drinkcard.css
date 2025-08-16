@@ -1,0 +1,245 @@
+/* DrinkCard.caffeine-info {
+  color: #6b7280;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Strength Indicator */
+.strength-indicator {
+    margin-top: 16px;
+  }
+  
+  .strength-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  
+  .strength-label {
+    font-size: 0.75rem;
+    color: #6b7280;
+  }
+  
+  .strength-percent {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #374151;
+  }
+  
+  .strength-bar {
+    height: 12px;
+    background: #e5e7eb;
+    border-radius: 50px;
+    overflow: hidden;
+  }
+  
+  .strength-fill {
+    height: 100%;
+    border-radius: 50px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Strength Fill Colors */
+  .strength-fill.espresso {
+    background: linear-gradient(to right, #f59e0b, #ea580c);
+  }
+  
+  .strength-fill.latte {
+    background: linear-gradient(to right, #facc15, #f59e0b);
+  }
+  
+  .strength-fill.black-tea {
+    background: linear-gradient(to right, #059669, #047857);
+  }
+  
+  .strength-fill.matcha {
+    background: linear-gradient(to right, #34d399, #14b8a6);
+  }
+  
+  .strength-fill.cola {
+    background: linear-gradient(to right, #ef4444, #ec4899);
+  }
+  
+  .strength-fill.redbull {
+    background: linear-gradient(to right, #3b82f6, #6366f1);
+  }
+  
+  .strength-fill.monster {
+    background: linear-gradient(to right, #9333ea, #ec4899);
+  }
+  
+  .strength-fill.default {
+    background: linear-gradient(to right, #9ca3af, #6b7280);
+  }
+  
+  /* Hover Effects */
+  .drink-card:hover .card-border {
+    transform: translateY(-2px);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 640px) {
+    .card-border {
+      width: 160px;
+      height: 220px;
+    }
+    
+    .card-content {
+      padding: 16px;
+    }
+    
+    .drink-icon {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+    
+    .drink-name {
+      font-size: 1rem;
+    }
+    
+    .caffeine-info {
+      font-size: 0.8rem;
+    }
+  }css */
+  .drink-card {
+    position: relative;
+    cursor: pointer;
+  }
+  
+  .card-border {
+    position: relative;
+    width: 192px;
+    height: 256px;
+    border-radius: 24px;
+    padding: 4px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  }
+  
+  .card-content {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(4px);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  
+  .drink-card:hover .drink-icon {
+    transform: scale(1.1);
+  }
+  
+  /* Color Themes */
+  .espresso {
+    background: linear-gradient(135deg, #f59e0b, #ea580c);
+  }
+  
+  .latte {
+    background: linear-gradient(135deg, #facc15, #f59e0b);
+  }
+  
+  .black-tea {
+    background: linear-gradient(135deg, #059669, #047857);
+  }
+  
+  .matcha {
+    background: linear-gradient(135deg, #34d399, #14b8a6);
+  }
+  
+  .cola {
+    background: linear-gradient(135deg, #ef4444, #ec4899);
+  }
+  
+  .redbull {
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+  }
+  
+  .monster {
+    background: linear-gradient(135deg, #9333ea, #ec4899);
+  }
+  
+  .default {
+    background: linear-gradient(135deg, #9ca3af, #6b7280);
+  }
+  
+  /* Count Badge */
+  .count-badge {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    z-index: 20;
+  }
+  
+  .badge-content {
+    background: white;
+    border-radius: 50px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    border: 4px solid #f3f4f6;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .badge-button {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 700;
+    transition: background-color 0.2s;
+  }
+  
+  .decrease {
+    background: #fecaca;
+    color: #dc2626;
+  }
+  
+  .decrease:hover {
+    background: #fca5a5;
+  }
+  
+  .increase {
+    background: #bbf7d0;
+    color: #16a34a;
+  }
+  
+  .increase:hover {
+    background: #86efac;
+  }
+  
+  .count-number {
+    font-weight: 700;
+    color: #1f2937;
+    min-width: 20px;
+    text-align: center;
+  }
+  
+  /* Drink Info */
+  .drink-info {
+    text-align: center;
+  }
+  
+  .drink-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+    transition: transform 0.3s;
+  }
+  
+  .drink-name {
+    font-weight: 700;
+    font-size: 1.125rem;
+    color: #1f2937;
+    margin: 0 0 4px 0;
+  }
+  

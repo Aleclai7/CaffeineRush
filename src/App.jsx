@@ -10,7 +10,7 @@ const drinks = [
   { name: "Matcha Latte", caffeine: 20, icon: "🌿", color: "matcha" },
   { name: "Coca-Cola", caffeine: 34, icon: "🥤", color: "cola" },
   { name: "Red Bull", caffeine: 80, icon: "🪽", color: "redbull" },
-  { name: "Monster Energy", caffeine: 160, icon: "👹", color: "monster" },
+  { name: "Monster", caffeine: 160, icon: "👹", color: "monster" },
 ];
 
 const MAX_DISPLAY_SAFE = 500;
@@ -102,7 +102,7 @@ export default function App() {
       <header className="app-header">
         <div className="header-content">
           <h1 className="app-title">
-            Caffeine Tracker ☕
+            Caffeine Rush ☕
           </h1>
           <p className="app-subtitle">Monitor your daily caffeine intake with style</p>
         </div>

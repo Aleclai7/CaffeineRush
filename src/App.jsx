@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import DrinkCard from "./DrinkCard";
+import DrinkCard from "./Drinkcard";
 import './App.css';
 
 const drinks = [
